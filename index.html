@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cairo Vet Clinic</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f7f9;
+      color: #333;
+    }
+    header {
+      background: #2a9d8f;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    nav {
+      background: #264653;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 15px;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background: #1b3a4b;
+    }
+    .hero {
+      padding: 60px 20px;
+      text-align: center;
+      background: url('https://images.unsplash.com/photo-1583337130417-3346a1be7dee') no-repeat center/cover;
+      color: white;
+    }
+    .hero h1 {
+      font-size: 40px;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    footer {
+      background: #264653;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+    .btn {
+      background: #e76f51;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Cairo Vet Clinic</h1>
+  <p>Professional Care for Your Pets 🐶🐱</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+  <h1>Your Pet’s Health Comes First</h1>
+  <p>Trusted veterinary services in Cairo</p>
+  <a href="#contact" class="btn">Book Appointment</a>
+</section>
+
+<section id="about" class="section">
+  <h2>About Us</h2>
+  <p>
+    At Cairo Vet Clinic, we provide compassionate and professional care for pets.
+    Our experienced veterinarians ensure your animals receive the best treatment possible.
+  </p>
+</section>
+
+<section id="services" class="section">
+  <h2>Our Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Checkups</h3>
+      <p>Routine health examinations and consultations.</p>
+    </div>
+    <div class="card">
+      <h3>Vaccinations</h3>
+      <p>Essential vaccines to keep your pet safe.</p>
+    </div>
+    <div class="card">
+      <h3>Surgery</h3>
+      <p>Safe and professional surgical procedures.</p>
+    </div>
+    <div class="card">
+      <h3>Emergency Care</h3>
+      <p>24/7 urgent medical attention.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <h2>Contact Us</h2>
+  <p><strong>Address:</strong> Cairo, Egypt</p>
+  <p><strong>Phone:</strong> +20 123 456 7890</p>
+  <p><strong>Email:</strong> info@cairovetclinic.com</p>
+</section>
+
+<footer>
+  <p>&copy; 2026 Cairo Vet Clinic. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
